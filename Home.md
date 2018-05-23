@@ -14,7 +14,26 @@ You have been making such wierd menus before...
 
 Now look into the code that it takes to build it
 
-![Code for numbered menu style](https://user-images.githubusercontent.com/34955854/40404888-b0ebfe86-5e77-11e8-8a80-9d68805b1d9b.PNG)
+````c++
+int main()
+{
+	int menu_id;
+
+	cout<<"1. Apples"<<endl;
+	cout<<"2. Bananas"<<endl;
+	cout<<"3. Grapes"<<endl;
+	cout<<"4. Guava"<<endl;
+	cout<<"5. Potato"<<endl;
+	cout<<"6. Tomato"<<endl;
+	cout<<"7. Ginger"<<endl;
+
+	cout<<endl<<"Enter your choice: ";
+	cin>>menu_id;
+
+	cout<<endl<<"You entered menu_id: "<<menu_id;
+	return 0;
+}
+````
 
 ***
 
@@ -26,4 +45,23 @@ What about this kind of menu?
 
 With substansial less amout of code
 
-![Code for visual menu style](https://user-images.githubusercontent.com/34955854/40405622-09819300-5e7b-11e8-8eaf-bd5434106684.PNG)
+````c++
+#include "menu_creator.cpp"
+
+int main()
+{
+	position str;
+	str.x=0;
+	str.y=0;
+
+	int no_items=7;
+	char menu_items[no_items][260]={"Apples","Bananas","Grapes","Guava","Potato","Tomato","Ginger"};
+	int menu_id;
+
+	menu_id=menu(str, menu_items, no_items);
+
+	cout<<"You entered menu_id: "<<menu_id+1;
+
+	return 0;
+}
+````
