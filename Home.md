@@ -2,17 +2,18 @@ Hello World! Welcome to the Visual-MenuCreator wiki!
 
 > Simplicity is the ultimate sophistication. _-Leonardo da Vinci_
 
-Keeping that on mind, an attempt to create a simpler menu has been taken into account. Remember those age old menus where you would need to number the menu items: that would be a history now. This visual menu would take a lead to solve those complicated menu styling in a bliss, making it more easier for the programmer for conveying menu under a better view.
+Keeping that in mind, an attempt to create a simpler menu has been taken into account. Remember those age-old menus where you would need to number the menu items: that would be a history now. This visual menu would take a lead to solve those complicated menu styling in a bliss, making it easier for the programmer for conveying menu under a better view.
 
+Let's take a look into both the old and new menu styles before judging their pros and cons.
 ***
 
 ## Old: Numbered Menu Style
 
 ![Numbered menu style](https://user-images.githubusercontent.com/34955854/40404825-6f0e0ac2-5e77-11e8-8828-2e86e9e17289.PNG)
 
-You have been making such wierd menus before...
+You have been making such weird menus before...
 
-Now look into the code that it takes to build it
+Now look into the code that it takes to build it:
 
 ````c++
 int main()
@@ -35,6 +36,8 @@ int main()
 }
 ````
 
+Alternatively, consider the following styling.
+
 ***
 
 ## New: Visual Menu Style
@@ -43,7 +46,7 @@ int main()
 
 What about this kind of menu?
 
-With substansial less amout of code
+With substansial less amout of code:
 
 ````c++
 #include "menu_creator.cpp"
