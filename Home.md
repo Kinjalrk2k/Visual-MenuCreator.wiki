@@ -65,3 +65,5 @@ int main()
 	return 0;
 }
 ````
+
+It would be really a fun to use your ARROW KEYS to scroll along the menu items and press RETURN to selected the desired menu item. This kind of menu will help the user to visualize the menu in a better way to select an item with the indicator "->" than to scratch their heads searching for a respective number in the old menu style.
