@@ -1,1 +1,0 @@
-![Programmer... Code...](https://user-images.githubusercontent.com/34955854/40554262-c783eaf4-6062-11e8-9a85-966108ebd4ae.jpg)
