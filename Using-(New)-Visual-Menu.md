@@ -111,15 +111,15 @@ And if you are not interested in using gaps, alternatively, use this
 menu_id=menu(str, menu_items, no_items);
 ````
 
-Once the above command is executed, the menu will show up and you will be able to use it with the ARROW KEYS. When the user presses RETURN key, the menu id of the respective menu item is returned.
+Once the above command is executed, the menu will show up and you will be able to use it with the ARROW KEYS. When the user presses the RETURN key, the menu id of the respective menu item is returned.
 
 # Step 8:
 ### Handling the menu id!
 
-After the menu id is returned, you would certainly need to handle it correctly for the further progrss to be done.
-The menu id is maintained with the respective order of the menu items, i.e., if the first menu item is selected, then menu id retured is zero, if the second one is selected, the the menu id returned is 1.... if the nth one is selected, then the menu id returned id n-1.
+After the menu id is returned, you would certainly need to handle it correctly for the further progress to be done.
+The menu id is maintained with the respective order of the menu items, i.e., if the first menu item is selected, then menu id returned is zero, if the second one is selected, then menu id returned is 1.... if the nth one is selected, then the menu id returned id n-1.
 
-Using the above example, following would be the menu id retured
+Using the above example, the following would be the menu id returned
 
 | If menu item selected | menu id returned |
 | --------------------- | ---------------- |
@@ -131,7 +131,7 @@ Using the above example, following would be the menu id retured
 | Tomato                | 5                |
 | Ginger                | 6                |
 
-You can later use a switch-case statement on this menu id to handle different menu items effeciently
+You can later use a switch-case statement on this menu id to handle different menu items efficiently
 
 Such as in the following code:
 ````c++
