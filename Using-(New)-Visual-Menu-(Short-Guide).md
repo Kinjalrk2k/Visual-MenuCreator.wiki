@@ -1,5 +1,5 @@
 ````c++
-#include "menu_creator.cpp" // include nessecasry files
+#include "menu_creator.cpp" // include necessary files
 
 int main()
 {
@@ -7,7 +7,7 @@ int main()
 	str.x=0;
 	str.y=0;
 
-        // initialise all nessecasry arguments
+        // initialise all necessary arguments
 	int no_items=7;
 	char menu_items[no_items][260]={"Apples","Bananas","Grapes","Guava","Potato","Tomato","Ginger"};
 	int menu_id;
