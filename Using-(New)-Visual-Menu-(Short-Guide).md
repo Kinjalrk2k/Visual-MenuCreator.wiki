@@ -1,5 +1,5 @@
 ````c++
-#include "menu_creator.cpp" // include necessary files
+#include "menu_creator.h" // include necessary files
 
 int main()
 {
