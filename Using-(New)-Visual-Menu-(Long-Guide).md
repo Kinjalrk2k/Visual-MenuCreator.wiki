@@ -5,24 +5,24 @@ All confusions regarding how to use this menu will be sorted out here...
 Please follow the guide step-wise
 
 # Step 1:
-### Include the .cpp file!
+### Include the .h file!
 
-You must be using this menu in your programs, so make sure that you put the menu_creator.cpp in your working directory.
+You must be using this menu in your programs, so make sure that you put the menu_creator.h in your working directory.
 
 Then you can just use the following statement
 
 ````c++
-#include "menu_creator.cpp"
+#include "menu_creator.h"
 ````
 
-If you intend to use this file from a static location or from a variable directory(within your working directory), then do include that path, so that your program can use the code within menu_creator.cpp
+If you intend to use this file from a static location or from a variable directory(within your working directory), then do include that path, so that your program can use the code within menu_creator.h
 
 # Step 2:
-### Verify menu_creator.cpp file once again!
+### Verify menu_creator.h file once again!
 
-Open the menu_creator.cpp file in your editor and verify that the main() function in menu_creator.cpp is either deleted or commented out. If not, then the main() function would conflict with the main() function in your program and ultimately return an error
+Open the menu_creator.h file in your editor and verify that the main() function in menu_creator.h is either deleted or commented out. If not, then the main() function would conflict with the main() function in your program and ultimately return an error
 
-**Warning: The main function in menu_creator.cpp was intended for representative purposes, so you don't need that part of the code in your program!**
+**Warning: The main function in menu_creator.h was intended for representative purposes, so you don't need that part of the code in your program!**
 
 # Step 3:
 ### Identify your menu location!
@@ -30,7 +30,7 @@ A crucial step. You have to identify the location at which your menu should be p
 
 *Think of the console window as a graph paper.
 
-Follow the diagram given in the menu_creator.cpp(also presented below:)
+Follow the diagram given in the menu_creator.h(also presented below:)
 ````c++
 /*	NOTE: x and y position elements are based on the coordinate system
 		It looks like as if the whole program is in the 4th quadrant
